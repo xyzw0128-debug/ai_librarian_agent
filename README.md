@@ -4,7 +4,7 @@
 LangChain v1 `create_agent`와 로컬 Ollama 모델(`qwen3:4b-instruct-2507-q4_K_M`)로 동작하며,
 수업 자료 `project_4/05_full_agent.py`(CS Mail Agent)의 구조를 바탕으로 만들었습니다.
 
-- 데모 영상: (YouTube 링크 추가 예정)
+- 데모 영상: https://youtu.be/Cb0icgAjPQA
 - 논문보고서: (추가 예정)
 
 > 대출 기록과 회신 도구는 실제 도서관 시스템에 연결되지 않은 **시연용**입니다.
